@@ -4,6 +4,8 @@ namespace C50_GSat_Basics03
 {
 
     using System.Text;
+    using static System.Runtime.InteropServices.JavaScript.JSType;
+
     internal class Program
     {
         static void Main(string[] args)
@@ -120,13 +122,24 @@ namespace C50_GSat_Basics03
             string[] books = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
             for (int i = 0; i < books.Length; i++)
             {
-                Console.WriteLine(i);
+                Console.WriteLine($"{i + 1}. {books[i]}");
+            }
+
+
+
+            #endregion
+
+            #region question 13
+            //Using the same books array, use a while loop to print every book title.
+            string[] books1 = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            int j = 0;
+            while (j < books1.Length)
                 {
 
+                Console.WriteLine(books1[j]);
+                    j++;
                 }
-
+                #endregion
             }
-            #endregion
         }
     }
-}
