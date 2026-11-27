@@ -135,11 +135,11 @@ namespace C50_GSat_Basics03
             string[] books1 = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
             int j = 0;
             while (j < books1.Length)
-                {
+            {
 
                 Console.WriteLine(books1[j]);
-                    j++;
-                }
+                j++;
+            }
             #endregion
 
             #region question 14
@@ -173,8 +173,11 @@ namespace C50_GSat_Basics03
                 {
                     break;
                 }
+                Console.WriteLine(books4[i]);
             }
             #endregion
+
+
 
         }
     }
