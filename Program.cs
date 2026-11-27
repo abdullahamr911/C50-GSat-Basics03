@@ -13,7 +13,6 @@
             string upperTittle = title.ToUpper();
             Console.WriteLine(title);
             Console.WriteLine(upperTittle);
-
             #endregion
 
 
