@@ -51,6 +51,12 @@ namespace C50_GSat_Basics03
             Console.WriteLine("book: " + title1 + " pages: " + pages);
             #endregion
 
+            #region question 6
+            //Build the same sentence as above, but using string interpolation ($"...")
+            Console.WriteLine($"book: {title1} pages: {pages}");
+            #endregion
+
+           
         }
     }
 }
