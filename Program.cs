@@ -56,7 +56,10 @@ namespace C50_GSat_Basics03
             Console.WriteLine($"book: {title1} pages: {pages}");
             #endregion
 
-           
+            #region question 7
+            //Build the same sentence again, but using string.Format().
+            Console.WriteLine(string.Format("book: {0} pages: {1}", title1, pages));
+            #endregion
         }
     }
 }
