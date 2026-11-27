@@ -177,6 +177,21 @@ namespace C50_GSat_Basics03
             }
             #endregion
 
+            #region question 17
+            //Using the same books array, print every title except "The Pragmatic Programmer"(skip it with
+            //continue, don't stop the loop)
+            string[] books5 = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            for (int i = 0; i<books5.Length; i++) {
+            
+                if (books5[i]=="The Pragmatic Programmer")
+                {
+                    continue;
+                }
+                Console.WriteLine(books5[i]);
+            }
+
+            #endregion
+
 
 
         }
