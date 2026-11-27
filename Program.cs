@@ -84,6 +84,28 @@ namespace C50_GSat_Basics03
             }
 
             #endregion
+
+            #region question 10
+            //Given string title = "Refactoring";, write a switch statement that prints "Great choice!" if the title is
+            //"Clean Code", "Nice pick!" if it's "Refactoring", and "Never heard of it" for anything else.                  
+            string title2 = "Refactoring";
+            switch (title2)
+            {
+                case "clean code":
+                    Console.WriteLine("Great choice!");
+                    break;
+                case "refactoring":
+                    Console.WriteLine("nice pick!");
+                    break;
+                default:
+                    Console.WriteLine("never heard of it");
+                    break;
+
+            }
+            {
+
+            }
+            #endregion
         }
     }
 }
