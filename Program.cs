@@ -2,7 +2,7 @@
 
 namespace C50_GSat_Basics03
 {
-
+    using System.Reflection.Metadata;
     using System.Text;
     using System.Timers;
     using static System.Runtime.InteropServices.JavaScript.JSType;
@@ -167,7 +167,7 @@ namespace C50_GSat_Basics03
             //Using the same books array, loop through it and print each title, but stop completely(break) once
             //you reach "Refactoring".
             string[] books4 = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            for(int i = 0; i < books4.Length; i++)
+            for (int i = 0; i < books4.Length; i++)
             {
                 if (books4[i] == "Refactoring")
                 {
@@ -181,9 +181,10 @@ namespace C50_GSat_Basics03
             //Using the same books array, print every title except "The Pragmatic Programmer"(skip it with
             //continue, don't stop the loop)
             string[] books5 = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
-            for (int i = 0; i<books5.Length; i++) {
-            
-                if (books5[i]=="The Pragmatic Programmer")
+            for (int i = 0; i < books5.Length; i++)
+            {
+
+                if (books5[i] == "The Pragmatic Programmer")
                 {
                     continue;
                 }
@@ -192,8 +193,17 @@ namespace C50_GSat_Basics03
 
             #endregion
 
+            #region  question 18
+            //Write a method PrintFirstBook() that prints the first book in the books array.If the array is empty,
+            //use return to exit the method early instead of printing anything.
+
+            // i can't solve this
+            {
+            #endregion
 
 
+
+            }
         }
     }
-    }
+}
