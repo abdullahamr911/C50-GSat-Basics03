@@ -4,6 +4,7 @@ namespace C50_GSat_Basics03
 {
 
     using System.Text;
+    using System.Timers;
     using static System.Runtime.InteropServices.JavaScript.JSType;
 
     internal class Program
@@ -139,7 +140,19 @@ namespace C50_GSat_Basics03
                 Console.WriteLine(books1[j]);
                     j++;
                 }
-                #endregion
+            #endregion
+
+
+            #region question 14
+            //Write a do -while loop that prints "Checking book..." exactly 3 times
+            int k = 0;
+            do
+            {
+                Console.WriteLine("checking books");
+                k++;
             }
+            while (k < 3);
+            #endregion
         }
+    }
     }
