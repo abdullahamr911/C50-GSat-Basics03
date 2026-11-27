@@ -142,7 +142,6 @@ namespace C50_GSat_Basics03
                 }
             #endregion
 
-
             #region question 14
             //Write a do -while loop that prints "Checking book..." exactly 3 times
             int k = 0;
@@ -161,6 +160,19 @@ namespace C50_GSat_Basics03
 
             {
                 Console.WriteLine(book3);
+            }
+            #endregion
+
+            #region question 16
+            //Using the same books array, loop through it and print each title, but stop completely(break) once
+            //you reach "Refactoring".
+            string[] books4 = { "Clean Code", "The Pragmatic Programmer", "Refactoring" };
+            for(int i = 0; i < books4.Length; i++)
+            {
+                if (books4[i] == "Refactoring")
+                {
+                    break;
+                }
             }
             #endregion
 
